@@ -23,3 +23,9 @@ USER_AGENT = Hyte-kevät-2026
 
 - [Kubioscloud example for authorization](https://bitbucket.org/kubios/workspace/snippets/4X95xd/kubioscloud-example-for-authorization-code)
 - [Kubios Cloud API reference](https://analysis.kubioscloud.com/v1/portal/documentation/apis.html#kubioscloud-api-reference)
+
+## Asetukset
+1. Luo `.env`-tiedosto projektin juureen
+2. Lisää sinne omat KubiosCloud-tunnuksesi:
+KUBIOS_CLIENT_ID=your_client_id
+KUBIOS_CLIENT_SECRET=your_client_secret
