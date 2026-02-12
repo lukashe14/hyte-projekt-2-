@@ -1,0 +1,42 @@
+{
+    "type": "readiness",
+    "version": "1.4.0",
+    "artefact": 0,
+    "artefact_level": "GOOD",
+    "effective_prc": 100,
+    "effective_time": 120,
+    "analysis_segments": {
+        "noise_start": [0],
+        "noise_length": [5],
+        "analysis_start": [5],
+        "analysis_length": [115]
+    },
+    "create_timestamp": "2023-02-07T08:41:17.443562+00:00",
+    "physiological_age": 18.00,
+    "freq_domain": {
+        "HF_peak": 0.28,
+        "HF_power": 721.779829470606,
+        "HF_power_nu": 54.761925498542396,
+        "HF_power_prc": 50.215216154236685,
+        "LF_HF_power": 0.82608152968261439,
+        "LF_peak": 0.12666666666666668,
+        "LF_power": 596.24898562313479,
+        "LF_power_nu": 45.237815184201267,
+        "LF_power_prc": 41.48186257403497,
+        "VLF_peak": 0.04,
+        "VLF_power": 119.34050928654747,
+        "VLF_power_prc": 8.3026834847630226,
+        "tot_power": 1437.3727422653126
+    },
+    "mean_hr_bpm": 47.645352851816043,
+    "mean_rr_ms": 1259.304347826087,
+    "pns_index": 1.7941479368098474,
+    "readiness": 62.5,
+    "respiratory_rate": [],
+    "rmssd_ms": 47.416088104597932,
+    "sd1_ms": 34.344346185895489,
+    "sd2_ms": 41.266303869645569,
+    "sdnn_ms": 37.698488269778629,
+    "sns_index": -0.99265420292525841,
+    "stress_index": 11.304171779689023
+}

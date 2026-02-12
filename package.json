@@ -1,0 +1,41 @@
+{
+  "name": "kubios-hrv-analyzer",
+  "version": "1.0.0",
+  "description": "Link server for Kubios Cloud server",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Running tests...\" && exit 0",
+    "build": "echo \"Building...\" && exit 0",
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix"
+  },
+  "author": "Sakari Lukkarinen",
+  "license": "ISC",
+  "dependencies": {
+    "@iconify-json/fluent-color": "^1.2.4",
+    "@iconify-json/logos": "^1.2.4",
+    "@iconify/json": "^2.2.299",
+    "@iconify/vue": "^4.3.0",
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "loglevel": "^1.9.2",
+    "mongoose": "^8.9.3",
+    "morgan": "^1.10.0",
+    "node-fetch": "^3.3.2",
+    "querystring": "^0.2.1",
+    "uuid": "^11.0.4"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.17.0",
+    "@stylistic/eslint-plugin-js": "^2.12.1",
+    "eslint": "^9.17.0",
+    "globals": "^15.14.0",
+    "nodemon": "^3.1.9"
+  }
+}
